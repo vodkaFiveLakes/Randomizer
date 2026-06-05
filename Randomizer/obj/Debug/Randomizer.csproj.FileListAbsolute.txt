@@ -1,0 +1,10 @@
+E:\C# projects\Randomizer\Randomizer\bin\Debug\Randomizer.exe.config
+E:\C# projects\Randomizer\Randomizer\bin\Debug\Randomizer.exe
+E:\C# projects\Randomizer\Randomizer\bin\Debug\Randomizer.pdb
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.csproj.AssemblyReference.cache
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.Properties.Resources.resources
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.csproj.GenerateResource.cache
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.csproj.CoreCompileInputs.cache
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.exe
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.pdb
+E:\C# projects\Randomizer\Randomizer\obj\Debug\Randomizer.Form1.resources

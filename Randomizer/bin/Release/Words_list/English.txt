@@ -1,0 +1,142 @@
+Sun
+Wind
+Rain
+Snow
+Forest
+Woods
+River
+Flower
+Mother
+Mum
+Mom
+Father
+Dad
+Friend
+Teacher
+Doctor
+Happiness
+Mind
+Intelligence
+Bread
+Water
+Milk
+Apple
+Coffee
+Sugar
+Go
+Walk
+See
+Speak
+Talk
+Love
+Think
+Know
+Computer
+Phone
+Internet
+Business
+Manager
+Cat
+Dog
+House
+Car
+Blue
+Red
+Big
+Small
+Time
+Day
+Night
+Person
+Human
+City
+Country
+Book
+Word
+Door
+Window
+Table
+Chair
+Hand
+Arm
+Foot
+Leg
+Head
+Heart
+Thought
+Dream
+Space
+Animal
+Good
+Bad
+New
+Old
+Young
+Beautiful
+Clever
+Smart
+Stupid
+Happy
+Cheerful
+Sad
+Warm
+Cold
+Fast
+Slow
+Loud
+To be
+To have
+To do
+To make
+To sleep
+To eat
+To drink
+To run
+To watch
+To look
+To hear
+To feel
+To work
+To study
+To learn
+To play
+To help
+To love
+I
+You
+He
+She
+It
+We
+You
+They
+This
+That
+These
+Those
+All
+Nobody
+Yes
+No
+Always
+Never
+Often
+Rarely
+Yesterday
+Today
+Tomorrow
+There
+Here
+Very
+Too
+Also
+And
+Or
+But
+Because
+If
+Then
+As
+Like
+So
+Thus
